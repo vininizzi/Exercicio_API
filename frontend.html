@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ESP32 Monitor</title>
+</head>
+<body>
+
+    <h1>Monitor ESP32</h1>
+
+    <h2>Temperatura:</h2>
+    <p id="temp">---</p>
+
+    <h2>Umidade:</h2>
+    <p id="umi">---</p>
+
+    <h2>LED:</h2>
+    <p id="led">---</p>
+
+    <button onclick="buscarDados()">
+        Atualizar
+    </button>
+
+    <script>
+
+        async function buscarDados() {
+
+            // =====================================
+            // EXERCÍCIO:
+            // Trocar IP abaixo pelo IP do ESP32
+            // =====================================
+
+            const url = "http://IP_DO_ESP32/sensor"
+
+            // =====================================
+            // EXERCÍCIO:
+            // Fazer comunicação
+            // =====================================
+
+        }
+
+    </script>
+
+</body>
+</html>
